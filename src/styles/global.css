@@ -1,0 +1,195 @@
+﻿:root {
+  --bg-primary: #071726;
+  --bg-panel: rgba(7, 31, 51, 0.72);
+  --text-primary: #eff8ff;
+  --text-secondary: #8eb3d4;
+  --accent-primary: #00d7ff;
+  --accent-secondary: #4d84ff;
+  --danger: #ff5d73;
+  --success: #22d86d;
+  --warning: #ffb347;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(95, 187, 255, 0.5) rgba(8, 29, 46, 0.88);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(8, 29, 46, 0.88);
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px rgba(95, 187, 255, 0.08);
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 2px solid rgba(8, 29, 46, 0.88);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(102, 190, 255, 0.78), rgba(49, 113, 214, 0.82));
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(121, 209, 255, 0.86), rgba(70, 136, 236, 0.9));
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg-primary);
+}
+
+body {
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.fade-transform-enter-active,
+.fade-transform-leave-active {
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.fade-transform-enter,
+.fade-transform-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.el-message {
+  min-width: 240px;
+  border-radius: 14px;
+}
+
+.el-button {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.el-button:hover {
+  transform: translateY(-1px);
+}
+
+.el-dialog {
+  border-radius: 24px;
+  overflow: hidden;
+  background: #061624;
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid rgba(95, 187, 255, 0.12);
+}
+
+.el-dialog__title,
+.el-dialog__headerbtn .el-dialog__close {
+  color: #edf7ff;
+}
+
+.logs-date-popper.el-picker-panel,
+.logs-select-popper.el-select-dropdown {
+  background: #081b2d;
+  border: 1px solid rgba(95, 187, 255, 0.18);
+  box-shadow: 0 20px 36px rgba(0, 0, 0, 0.28);
+}
+
+.logs-date-popper[x-placement^='bottom'] .popper__arrow,
+.logs-date-popper[x-placement^='top'] .popper__arrow,
+.logs-select-popper[x-placement^='bottom'] .popper__arrow,
+.logs-select-popper[x-placement^='top'] .popper__arrow {
+  border-bottom-color: rgba(95, 187, 255, 0.18);
+  border-top-color: rgba(95, 187, 255, 0.18);
+}
+
+.logs-date-popper[x-placement^='bottom'] .popper__arrow::after,
+.logs-date-popper[x-placement^='top'] .popper__arrow::after,
+.logs-select-popper[x-placement^='bottom'] .popper__arrow::after,
+.logs-select-popper[x-placement^='top'] .popper__arrow::after {
+  border-bottom-color: #081b2d;
+  border-top-color: #081b2d;
+}
+
+.logs-date-popper .el-picker-panel__body,
+.logs-date-popper .el-date-range-picker__content,
+.logs-date-popper .el-picker-panel__footer,
+.logs-date-popper .el-picker-panel__sidebar,
+.logs-date-popper .el-picker-panel__shortcut,
+.logs-date-popper .el-picker-panel__icon-btn,
+.logs-date-popper .el-date-range-picker__header div,
+.logs-date-popper .el-date-table th,
+.logs-date-popper .el-date-table td,
+.logs-date-popper .el-date-table td .cell,
+.logs-date-popper .el-picker-panel__link-btn,
+.logs-date-popper .el-time-panel {
+  background: transparent;
+  color: #d8ecff;
+}
+
+.logs-date-popper .el-picker-panel__footer,
+.logs-date-popper .el-picker-panel__sidebar,
+.logs-date-popper .el-date-table th {
+  border-color: rgba(95, 187, 255, 0.12);
+}
+
+.logs-date-popper .el-picker-panel__shortcut:hover,
+.logs-date-popper .el-picker-panel__icon-btn:hover,
+.logs-date-popper .el-date-table td.available:hover,
+.logs-date-popper .el-date-table td.available:hover .cell {
+  color: #00d7ff;
+}
+
+.logs-date-popper .el-date-table td.in-range div,
+.logs-date-popper .el-date-table td.in-range div:hover,
+.logs-date-popper .el-date-table.is-week-mode td.in-range div,
+.logs-date-popper .el-month-table td .cell:hover,
+.logs-date-popper .el-year-table td .cell:hover {
+  background: rgba(0, 215, 255, 0.12);
+}
+
+.logs-date-popper .el-date-table td.start-date span,
+.logs-date-popper .el-date-table td.end-date span,
+.logs-date-popper .el-date-table td.current:not(.disabled) span,
+.logs-date-popper .el-month-table td.current:not(.disabled) .cell,
+.logs-date-popper .el-year-table td.current:not(.disabled) .cell {
+  background: linear-gradient(135deg, #00d7ff, #4d84ff);
+  color: #04121e;
+}
+
+.logs-date-popper .el-button,
+.logs-date-popper .el-picker-panel__link-btn {
+  color: #d8ecff;
+}
+
+.logs-select-popper .el-scrollbar__view,
+.logs-select-popper .el-select-dropdown__item {
+  background: transparent;
+}
+
+.logs-select-popper .el-select-dropdown__item {
+  color: #d8ecff;
+}
+
+.logs-select-popper .el-select-dropdown__item.hover,
+.logs-select-popper .el-select-dropdown__item:hover {
+  background: rgba(0, 215, 255, 0.12);
+  color: #f5fbff;
+}
+
+.logs-select-popper .el-select-dropdown__item.selected {
+  color: #00d7ff;
+  font-weight: 600;
+}

@@ -1,0 +1,35 @@
+﻿<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#05101B"/>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1280" cy="180" r="220" fill="#10D9FF" fill-opacity="0.16"/>
+  <circle cx="260" cy="820" r="260" fill="#2C61FF" fill-opacity="0.16"/>
+  <path d="M0 760C180 696 360 696 540 718C718 740 910 836 1120 840C1304 844 1462 798 1600 742V1000H0V760Z" fill="#0A1C2E"/>
+  <path d="M0 834C214 768 390 768 564 786C764 806 920 884 1132 894C1304 902 1462 860 1600 820V1000H0V834Z" fill="#0D2740"/>
+  <rect x="220" y="398" width="104" height="348" rx="8" fill="#15334C"/>
+  <rect x="344" y="324" width="96" height="422" rx="8" fill="#183D59"/>
+  <rect x="462" y="434" width="90" height="312" rx="8" fill="#173853"/>
+  <rect x="590" y="358" width="112" height="388" rx="8" fill="#1A405D"/>
+  <rect x="726" y="278" width="126" height="468" rx="8" fill="#1C4666"/>
+  <rect x="876" y="404" width="120" height="342" rx="8" fill="#183B57"/>
+  <rect x="1022" y="454" width="86" height="292" rx="8" fill="#14314B"/>
+  <rect x="1128" y="338" width="106" height="408" rx="8" fill="#193D59"/>
+  <path d="M156 770H1454" stroke="#235985" stroke-width="4" stroke-dasharray="16 10"/>
+  <rect x="88" y="694" width="112" height="74" rx="12" fill="#E49833"/>
+  <rect x="110" y="644" width="68" height="58" rx="10" fill="#D8891F"/>
+  <circle cx="118" cy="774" r="16" fill="#1A2129"/>
+  <circle cx="168" cy="774" r="16" fill="#1A2129"/>
+  <rect x="1336" y="664" width="136" height="82" rx="12" fill="#EDA338"/>
+  <rect x="1358" y="616" width="92" height="56" rx="10" fill="#DE8F23"/>
+  <circle cx="1378" cy="752" r="18" fill="#1A2129"/>
+  <circle cx="1442" cy="752" r="18" fill="#1A2129"/>
+  <rect x="118" y="110" width="520" height="205" rx="32" fill="#07192B" fill-opacity="0.72" stroke="#1D4F77"/>
+  <text x="156" y="176" fill="#67E2FF" font-size="26" font-family="Microsoft YaHei, Arial">Smart Construction Safety Command</text>
+  <text x="156" y="238" fill="#F2F8FF" font-size="54" font-weight="700" font-family="Microsoft YaHei, Arial">智慧工地管理系统</text>
+  <text x="156" y="286" fill="#A3C5E4" font-size="22" font-family="Microsoft YaHei, Arial">无人机巡检 · AI 识别 · 记录追踪</text>
+  <defs>
+    <linearGradient id="bg" x1="800" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A2742"/>
+      <stop offset="1" stop-color="#05101B"/>
+    </linearGradient>
+  </defs>
+</svg>

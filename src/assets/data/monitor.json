@@ -1,0 +1,74 @@
+﻿{
+  "stats": {
+    "personCount": 6,
+    "helmetViolations": 2,
+    "battery": 74,
+    "altitude": 112,
+    "windSpeed": 3.6,
+    "speed": 8.9,
+    "flightTime": "26m 18s",
+    "signal": "优良"
+  },
+  "detections": [
+    {
+      "id": 1,
+      "label": "旋挖机作业正常",
+      "status": "safe",
+      "confidence": 97,
+      "left": 21,
+      "top": 67,
+      "width": 10,
+      "height": 18
+    },
+    {
+      "id": 2,
+      "label": "人员靠近设备",
+      "status": "danger",
+      "confidence": 93,
+      "left": 61,
+      "top": 55,
+      "width": 6,
+      "height": 10
+    },
+    {
+      "id": 3,
+      "label": "主作业机械运行",
+      "status": "safe",
+      "confidence": 96,
+      "left": 56,
+      "top": 72,
+      "width": 11,
+      "height": 18
+    },
+    {
+      "id": 4,
+      "label": "边坡区域重点关注",
+      "status": "danger",
+      "confidence": 91,
+      "left": 84,
+      "top": 56,
+      "width": 10,
+      "height": 17
+    }
+  ],
+  "events": [
+    {
+      "time": "10:28:16",
+      "message": "东侧入口识别到 1 起未佩戴安全帽事件",
+      "level": "danger",
+      "levelText": "紧急"
+    },
+    {
+      "time": "10:25:43",
+      "message": "巡检航线切换至 2 号楼脚手架外立面",
+      "level": "info",
+      "levelText": "提示"
+    },
+    {
+      "time": "10:21:09",
+      "message": "塔吊半径范围人员密度升高，请留意现场广播",
+      "level": "warning",
+      "levelText": "预警"
+    }
+  ]
+}

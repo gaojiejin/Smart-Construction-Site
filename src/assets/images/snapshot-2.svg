@@ -1,0 +1,18 @@
+﻿<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#0A1827"/>
+  <rect width="800" height="520" fill="url(#g)"/>
+  <rect x="52" y="76" width="696" height="368" rx="24" fill="#10263D"/>
+  <path d="M90 334C224 286 344 284 458 298C572 312 658 350 710 378V408H90V334Z" fill="#143149"/>
+  <rect x="142" y="204" width="110" height="150" rx="10" fill="#254F6E"/>
+  <rect x="282" y="166" width="122" height="188" rx="10" fill="#315C7D"/>
+  <rect x="438" y="214" width="110" height="140" rx="10" fill="#295576"/>
+  <circle cx="246" cy="312" r="15" fill="#FFD166"/>
+  <circle cx="312" cy="294" r="15" fill="#FFD166"/>
+  <circle cx="378" cy="316" r="15" fill="#FFD166"/>
+  <circle cx="444" cy="298" r="15" fill="#FFD166"/>
+  <circle cx="510" cy="320" r="15" fill="#FFD166"/>
+  <rect x="210" y="264" width="340" height="108" rx="18" fill="none" stroke="#FFB347" stroke-width="8" stroke-dasharray="14 10"/>
+  <rect x="110" y="38" width="150" height="42" rx="21" fill="#0B2136"/>
+  <text x="142" y="66" fill="#EEF8FF" font-size="24" font-family="Microsoft YaHei, Arial">人员聚集</text>
+  <defs><linearGradient id="g" x1="400" y1="0" x2="400" y2="520"><stop stop-color="#103555"/><stop offset="1" stop-color="#071221"/></linearGradient></defs>
+</svg>

@@ -1,0 +1,19 @@
+﻿<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#091624"/>
+  <rect width="800" height="520" fill="url(#g)"/>
+  <rect x="54" y="76" width="692" height="368" rx="24" fill="#10263D"/>
+  <path d="M92 334C224 286 346 286 458 298C562 310 650 344 710 378V408H92V334Z" fill="#143149"/>
+  <rect x="144" y="196" width="98" height="158" rx="10" fill="#254E6D"/>
+  <rect x="272" y="148" width="116" height="206" rx="10" fill="#2E597A"/>
+  <rect x="430" y="212" width="96" height="142" rx="10" fill="#2B5678"/>
+  <rect x="556" y="164" width="110" height="190" rx="10" fill="#315D7F"/>
+  <circle cx="314" cy="288" r="16" fill="#FFD166"/>
+  <rect x="300" y="306" width="28" height="54" rx="12" fill="#FF7878"/>
+  <circle cx="610" cy="276" r="16" fill="#FFD166"/>
+  <rect x="596" y="294" width="28" height="54" rx="12" fill="#FF7878"/>
+  <rect x="278" y="244" width="72" height="132" rx="18" fill="none" stroke="#FF5D73" stroke-width="8" stroke-dasharray="14 10"/>
+  <rect x="584" y="232" width="72" height="132" rx="18" fill="none" stroke="#FF5D73" stroke-width="8" stroke-dasharray="14 10"/>
+  <rect x="108" y="38" width="198" height="42" rx="21" fill="#0B2136"/>
+  <text x="138" y="66" fill="#EEF8FF" font-size="24" font-family="Microsoft YaHei, Arial">高处作业违规</text>
+  <defs><linearGradient id="g" x1="400" y1="0" x2="400" y2="520"><stop stop-color="#12395B"/><stop offset="1" stop-color="#06111D"/></linearGradient></defs>
+</svg>

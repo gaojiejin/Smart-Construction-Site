@@ -1,0 +1,15 @@
+﻿<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#0A1827"/>
+  <rect width="800" height="520" fill="url(#g)"/>
+  <rect x="58" y="78" width="684" height="364" rx="24" fill="#11283E"/>
+  <path d="M94 330C220 282 336 276 448 292C560 308 646 348 706 378V408H94V330Z" fill="#16324C"/>
+  <rect x="132" y="208" width="118" height="146" rx="10" fill="#26506F"/>
+  <rect x="286" y="174" width="126" height="180" rx="10" fill="#335D7E"/>
+  <rect x="462" y="218" width="112" height="136" rx="10" fill="#2A5577"/>
+  <circle cx="350" cy="290" r="16" fill="#FFD166"/>
+  <rect x="334" y="308" width="32" height="52" rx="12" fill="#FF7878"/>
+  <rect x="320" y="252" width="64" height="126" rx="16" fill="none" stroke="#FF5D73" stroke-width="8" stroke-dasharray="14 10"/>
+  <rect x="110" y="38" width="188" height="42" rx="21" fill="#0B2136"/>
+  <text x="138" y="66" fill="#EEF8FF" font-size="24" font-family="Microsoft YaHei, Arial">未佩戴安全帽</text>
+  <defs><linearGradient id="g" x1="400" y1="0" x2="400" y2="520"><stop stop-color="#123B5D"/><stop offset="1" stop-color="#071321"/></linearGradient></defs>
+</svg>
